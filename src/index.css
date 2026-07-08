@@ -1,0 +1,76 @@
+:root {
+  /* Paleta */
+  --color-fondo: #ffffff;
+  --color-panel: #fbfbf9;
+  --color-borde: #e4e2dc;
+  --color-tinta: #1f2620;
+  --color-tinta-tenue: #6b6f68;
+
+  --color-primario: #0f6e5c;
+  --color-primario-hover: #0b5747;
+  --color-primario-suave: #e4f2ee;
+
+  --color-peligro: #b5464a;
+  --color-peligro-suave: #f9e9e9;
+
+  --color-personal: #0f6e5c;
+  --color-trabajo: #3a5a9b;
+  --color-casa: #c07a2b;
+
+  --fuente-display: 'Fraunces', Georgia, serif;
+  --fuente-cuerpo: 'IBM Plex Sans', system-ui, sans-serif;
+
+  --radio: 10px;
+  --sombra: 0 1px 2px rgba(31, 38, 32, 0.06), 0 6px 20px rgba(31, 38, 32, 0.06);
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--fuente-cuerpo);
+  color: var(--color-tinta);
+  background: var(--color-fondo);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-display);
+  font-weight: 600;
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primario);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
